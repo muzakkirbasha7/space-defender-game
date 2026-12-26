@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Space Defender</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="hud">
+      <div><span>Score</span><strong id="score">0</strong></div>
+      <div><span>Lives</span><strong id="lives">3</strong></div>
+      <div><span>Level</span><strong id="level">1</strong></div>
+      <div><span>Best</span><strong id="best">0</strong></div>
+    </header>
+
+    <div class="canvas-wrap">
+      <canvas id="game" width="420" height="560" aria-label="Space Defender game"></canvas>
+      <div id="overlay" class="overlay">
+        <h1>Space Defender</h1>
+        <p>Drag on the screen or use arrow keys to move. Your ship shoots automatically.</p>
+        <button id="startButton" type="button">Start game</button>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="pauseButton" type="button">Pause</button>
+      <button id="restartButton" type="button">Restart</button>
+    </div>
+    <p class="hint">Phone: drag to move &nbsp;•&nbsp; Keyboard: ← → ↑ ↓ or WASD &nbsp;•&nbsp; Space: pause</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
